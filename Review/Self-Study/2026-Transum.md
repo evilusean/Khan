@@ -1,2 +1,11 @@
+Since you learn more from your mistakes than you do from your successes, keep note of what you did wrong and why for Future Sean.
+
 https://www.transum.org/software/sw/starter_of_the_day/students/Surds.asp
-2026-12-19 - Completed Surds Level 1 Self Test
+## 2026-12-19 - Completed Surds Level 1 Self Test
+### Radical Simplification Errors
+- **$\sqrt{8} \rightarrow 3$ (rule confusion):** Counted exponents like $\log_2(8) = 3$ instead of pairing square-root factors ($2\sqrt{2}$).
+- **$\sqrt{150} \rightarrow 10\sqrt{5}$ (non-square pullout):** Pulled out $10$ without checking $10^2 \neq 150$; real answer is $5\sqrt{6}$ ($\sqrt{25 \cdot 6}$).
+- **$\sqrt{252} \rightarrow 18$ (division slip):** Split $126 / 2$ as $81$ instead of $63$; real answer is $6\sqrt{7}$ ($\sqrt{36 \cdot 7}$).
+- **$\sqrt{729} = 27$:** **Don't brute-force divide by 3**—bracket between $20^2$ ($400$) and $30^2$ ($900$), match the last digit $9$ ($3$ or $7$), pick closer to $900$.
+- **$\sqrt{891} = 9\sqrt{11}$: Digits sum to $18$ (divisible by $9$)**, so $891 = 9 \times 99 = 81 \times 11$, pulling out $\sqrt{81} = 9$.
+- 
