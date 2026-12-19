@@ -19,6 +19,8 @@ Varsity Tutors (Solving Exponential & Logarithmic Equations) - Algebra 3 practic
 
 MathQuizily - Printable PDF math test generator with separate step-by-step worked answer keys (no student accounts; pay-per-test from $1 USD): [https://www.mathquizily.com/math-test-generator/](https://www.mathquizily.com/math-test-generator/)
 
+Paul's Online Math Notes - Clean, printable algebra and calculus practice problem sets with separate worked solutions for offline self-testing: [https://tutorial.math.lamar.edu/](https://tutorial.math.lamar.edu/)
+
 
 
 
