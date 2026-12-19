@@ -15,3 +15,25 @@ EloMath - Topic-based math practice quizzes (including Exponential & Logarithmic
 
 Varsity Tutors (Exponents & Logarithms) - Free 20-question practice test under IB Math AA where you complete the set first and review missed problems afterward: [https://www.varsitytutors.com/practice/subjects/ib-mathematics-analysis-and-approaches/quiz/exponents-and-logarithms](https://www.varsitytutors.com/practice/subjects/ib-mathematics-analysis-and-approaches/quiz/exponents-and-logarithms)
 
+Varsity Tutors (Solving Exponential & Logarithmic Equations) - Algebra 3 practice quiz focused on base conversion, substitution, nested logs, and extraneous-root domain checks: [https://www.varsitytutors.com/practice/subjects/algebra-3/quiz/solving-exponential-and-logarithmic-equations](https://www.varsitytutors.com/practice/subjects/algebra-3/quiz/solving-exponential-and-logarithmic-equations)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
