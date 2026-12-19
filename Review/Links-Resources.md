@@ -6,3 +6,5 @@ https://www.youtube.com/watch?v=i6sbjtJjJ-A
 
 Transum - Self-marking exercises for logarithms across 6 levels (converting forms, log laws, natural logs, and solving equations) with an inline formula editor: [https://www.transum.org/Maths/Exercise/Logarithms/](https://www.transum.org/Maths/Exercise/Logarithms/)
 
+Transum (Surds / Radicals) - Self-marking radical simplification, multiplication, and rationalizing exercises across multiple difficulty levels: [https://www.transum.org/software/sw/starter_of_the_day/students/Surds.asp](https://www.transum.org/software/sw/starter_of_the_day/students/Surds.asp)
+
