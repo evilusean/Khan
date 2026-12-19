@@ -4,6 +4,7 @@ https://github.com/evilusean/Khan/blob/main/TODO-FutureSeanProblems-Review.md
 TOGCT - Algebra 2 Introduction, Basic Review, Factoring, Slope, Absolute Value, Linear, Quadratic Equations (4 hours) :
 https://www.youtube.com/watch?v=i6sbjtJjJ-A
 
+Rules for Radicals (I'm still struggling with radicals, drill until you get it) :
 Transum - Self-marking exercises for logarithms across 6 levels (converting forms, log laws, natural logs, and solving equations) with an inline formula editor: [https://www.transum.org/Maths/Exercise/Logarithms/](https://www.transum.org/Maths/Exercise/Logarithms/)
 
 Transum (Surds / Radicals) - Self-marking radical simplification, multiplication, and rationalizing exercises across multiple difficulty levels: [https://www.transum.org/software/sw/starter_of_the_day/students/Surds.asp](https://www.transum.org/software/sw/starter_of_the_day/students/Surds.asp)
@@ -23,7 +24,8 @@ Paul's Online Math Notes - Clean, printable algebra and calculus practice proble
 
 OpenStax College Algebra - Free downloadable textbook PDF with extensive Chapter 5 and Chapter 6 problem sets on radicals, exponentials, and logarithms: [https://openstax.org/details/books/college-algebra-2e](https://openstax.org/details/books/college-algebra-2e)
 
-
+Radicals Practice Test :
+https://mrgrahammath.weebly.com/uploads/8/6/7/0/8670681/radicals_practice_test.pdf
 
 
 
