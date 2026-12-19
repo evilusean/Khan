@@ -21,6 +21,8 @@ MathQuizily - Printable PDF math test generator with separate step-by-step worke
 
 Paul's Online Math Notes - Clean, printable algebra and calculus practice problem sets with separate worked solutions for offline self-testing: [https://tutorial.math.lamar.edu/](https://tutorial.math.lamar.edu/)
 
+OpenStax College Algebra - Free downloadable textbook PDF with extensive Chapter 5 and Chapter 6 problem sets on radicals, exponentials, and logarithms: [https://openstax.org/details/books/college-algebra-2e](https://openstax.org/details/books/college-algebra-2e)
+
 
 
 
