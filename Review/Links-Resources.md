@@ -17,6 +17,8 @@ Varsity Tutors (Exponents & Logarithms) - Free 20-question practice test under I
 
 Varsity Tutors (Solving Exponential & Logarithmic Equations) - Algebra 3 practice quiz focused on base conversion, substitution, nested logs, and extraneous-root domain checks: [https://www.varsitytutors.com/practice/subjects/algebra-3/quiz/solving-exponential-and-logarithmic-equations](https://www.varsitytutors.com/practice/subjects/algebra-3/quiz/solving-exponential-and-logarithmic-equations)
 
+MathQuizily - Printable PDF math test generator with separate step-by-step worked answer keys (no student accounts; pay-per-test from $1 USD): [https://www.mathquizily.com/math-test-generator/](https://www.mathquizily.com/math-test-generator/)
+
 
 
 
