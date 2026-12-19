@@ -8,3 +8,5 @@ Transum - Self-marking exercises for logarithms across 6 levels (converting form
 
 Transum (Surds / Radicals) - Self-marking radical simplification, multiplication, and rationalizing exercises across multiple difficulty levels: [https://www.transum.org/software/sw/starter_of_the_day/students/Surds.asp](https://www.transum.org/software/sw/starter_of_the_day/students/Surds.asp)
 
+Transum (Indices / Exponents) - Self-marking drills covering positive, zero, negative, and fractional exponents plus equation solving: [https://www.transum.org/software/sw/starter_of_the_day/students/Indices.asp](https://www.transum.org/software/sw/starter_of_the_day/students/Indices.asp)
+
