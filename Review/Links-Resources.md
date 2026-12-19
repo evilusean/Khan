@@ -4,3 +4,5 @@ https://github.com/evilusean/Khan/blob/main/TODO-FutureSeanProblems-Review.md
 TOGCT - Algebra 2 Introduction, Basic Review, Factoring, Slope, Absolute Value, Linear, Quadratic Equations (4 hours) :
 https://www.youtube.com/watch?v=i6sbjtJjJ-A
 
+Transum - Self-marking exercises for logarithms across 6 levels (converting forms, log laws, natural logs, and solving equations) with an inline formula editor: [https://www.transum.org/Maths/Exercise/Logarithms/](https://www.transum.org/Maths/Exercise/Logarithms/)
+
