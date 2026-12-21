@@ -9,3 +9,7 @@ https://www.transum.org/software/sw/starter_of_the_day/students/Surds.asp
 - **$\sqrt{729} = 27$:** **Don't brute-force divide by 3**—bracket between $20^2$ ($400$) and $30^2$ ($900$), match the last digit $9$ ($3$ or $7$), pick closer to $900$.
 - **$\sqrt{891} = 9\sqrt{11}$: Digits sum to $18$ (divisible by $9$)**, so $891 = 9 \times 99 = 81 \times 11$, pulling out $\sqrt{81} = 9$.
 ## 2026-12-20 - Completed Surds Level 2 Self Test (Multiplication) :
+- **$\sqrt{12} \times \sqrt{11}$** : I pulled the $4$ out of the radical without taking its square root ($\sqrt{4} = 2$), giving $4\sqrt{33}$ instead of $2\sqrt{33}$.
+- $\sqrt{12} \times \sqrt{14}$ :I dropped the factor of $2$ from $14$ (multiplying $3 \times 7$ instead of $3 \times 14$), giving $2\sqrt{21}$ instead of $2\sqrt{42}$.
+- 
+`
