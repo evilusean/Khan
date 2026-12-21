@@ -8,4 +8,4 @@ https://www.transum.org/software/sw/starter_of_the_day/students/Surds.asp
 - **$\sqrt{252} \rightarrow 18$ (division slip):** Split $126 / 2$ as $81$ instead of $63$; real answer is $6\sqrt{7}$ ($\sqrt{36 \cdot 7}$).
 - **$\sqrt{729} = 27$:** **Don't brute-force divide by 3**—bracket between $20^2$ ($400$) and $30^2$ ($900$), match the last digit $9$ ($3$ or $7$), pick closer to $900$.
 - **$\sqrt{891} = 9\sqrt{11}$: Digits sum to $18$ (divisible by $9$)**, so $891 = 9 \times 99 = 81 \times 11$, pulling out $\sqrt{81} = 9$.
-- 
+## 2026-12-20 - Completed Surds Level 2 Self Test (Multiplication) :
