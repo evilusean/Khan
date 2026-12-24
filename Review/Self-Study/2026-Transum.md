@@ -12,6 +12,7 @@ https://www.transum.org/software/sw/starter_of_the_day/students/Surds.asp
 - **$\sqrt{12} \times \sqrt{11}$** : I pulled the $4$ out of the radical without taking its square root ($\sqrt{4} = 2$), giving $4\sqrt{33}$ instead of $2\sqrt{33}$.
 - $\sqrt{12} \times \sqrt{14}$ :I dropped the factor of $2$ from $14$ (multiplying $3 \times 7$ instead of $3 \times 14$), giving $2\sqrt{21}$ instead of $2\sqrt{42}$.
 ## 2026-12-24 - Completed Surds Level 3 Self Test :
-
+- $3\sqrt{15} \times \sqrt{12}$  : Your answer of $6\sqrt{45}$ was mathematically equivalent to the original expression, but it was marked wrong because $45$ still contained a perfect square factor ($9$), meaning it needed to be simplified further to $18\sqrt{5}$.
+- 
 
 `
