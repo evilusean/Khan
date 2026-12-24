@@ -11,6 +11,7 @@ https://www.transum.org/software/sw/starter_of_the_day/students/Surds.asp
 ## 2026-12-20 - Completed Surds Level 2 Self Test (Multiplication) :
 - **$\sqrt{12} \times \sqrt{11}$** : I pulled the $4$ out of the radical without taking its square root ($\sqrt{4} = 2$), giving $4\sqrt{33}$ instead of $2\sqrt{33}$.
 - $\sqrt{12} \times \sqrt{14}$ :I dropped the factor of $2$ from $14$ (multiplying $3 \times 7$ instead of $3 \times 14$), giving $2\sqrt{21}$ instead of $2\sqrt{42}$.
+## 2026-12-24 - Completed Surds Level 3 Self Test :
 
 
 `
