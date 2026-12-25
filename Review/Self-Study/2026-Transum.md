@@ -15,5 +15,5 @@ https://www.transum.org/software/sw/starter_of_the_day/students/Surds.asp
 - $3\sqrt{15} \times \sqrt{12}$  : Your answer of $6\sqrt{45}$ was mathematically equivalent to the original expression, but it was marked wrong because $45$ still contained a perfect square factor ($9$), meaning it needed to be simplified further to $18\sqrt{5}$.
 - $(3\sqrt[3]{5})^3$ : Your answer of $45$ was marked wrong because you squared the outside coefficient ($3^2 = 9$) instead of cubing it ($3^3 = 27$), which makes the correct answer $27 \cdot 5 = 135$
 ## 2026-12-25 - Completed Surds Level 4 Self Test :
-- $\sqrt{2} + \sqrt{32}$ : Your answer of $4\sqrt{2}$ only simplified $\sqrt{32}$ and forgot to add the first $\sqrt{2}$ (which has an implicit coefficient of $1$), making the correct answer $5\sqrt{2}$
-- 
+- $\sqrt{2} + \sqrt{32}$ : Your answer of $4\sqrt{2}$ only simplified $\sqrt{32}$ and forgot to add the first $\sqrt{2}$ (which has an implicit coefficient of $1$, making the correct answer $5\sqrt{2}$
+- $\sqrt{343} + \sqrt{448}$ : You got this wrong because you stopped testing primes after $3$ and $9$ without trying **$7$**. - **Simplify $\sqrt{343}$:** Factor out the largest perfect square: $343 = 49 \cdot 7$, so $\sqrt{343} = \sqrt{49 \cdot 7} = 7\sqrt{7}$. - **Simplify $\sqrt{448}$:** Factor out the largest perfect square: $448 = 64 \cdot 7$, so $\sqrt{448} = \sqrt{64 \cdot 7} = 8\sqrt{7}$. - **Add the like radicals:** Combine the outside coefficients and keep the radical the same: $7\sqrt{7} + 8\sqrt{7} = 15\sqrt{7}$.
