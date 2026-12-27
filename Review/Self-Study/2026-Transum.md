@@ -20,4 +20,4 @@ https://www.transum.org/software/sw/starter_of_the_day/students/Surds.asp
 ## 2026-12-26 - Completed Surds Level 5 Self Test :
 -  $\frac{\sqrt{48}}{\sqrt{4}}$ For $\frac{\sqrt{48}}{\sqrt{4}}$, answering $4\sqrt{3}$ forgot to divide by $\sqrt{4} = 2$, whereas dividing or simplifying both terms gives $2\sqrt{3}$
 - $\frac{\sqrt{1584}}{\sqrt{12}}$ : Answering $12$ miscalculated $\frac{1584}{12}$ as $144$ (whose square root is $12$) instead of $132$, which simplifies to $2\sqrt{33}$.
-- 
+## 2026-12-27 - Completed Surds Level 6 Self Test :
