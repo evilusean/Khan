@@ -25,4 +25,6 @@ https://www.transum.org/software/sw/starter_of_the_day/students/Surds.asp
 - For $\frac{18\sqrt{4}}{3\sqrt{3}}$, you dropped the $\sqrt{3}$ from the denominator instead of rationalizing it (and left $\sqrt{4}$ unsimplified); dividing $18 \div 3 = 6$, simplifying $\sqrt{4} = 2$ to get $\frac{12}{\sqrt{3}}$, and multiplying top and bottom by $\sqrt{3}$ gives $\frac{12\sqrt{3}}{3} = 4\sqrt{3}$
 ## 2026-12-28 - Completed Surds Level 7 Self Test :
 - $\frac{15}{\sqrt{5}} - \sqrt{20}$ : You cannot subtract numbers directly inside square roots ($\sqrt{45} - \sqrt{20} \neq \sqrt{25}$); instead, simplify each term to like radicals first ($3\sqrt{5} - 2\sqrt{5}$) to get $\sqrt{5}$.
-- $(3\sqrt{2} - 2)^3$ :FOILing $(3\sqrt{2}-2)^2$ gives $22 - 12\sqrt{2}$ (not $22 - 6\sqrt{2}$), so multiplying by $(3\sqrt{2}-2)$ leaves you short by $12\sqrt{2}$ ($78\sqrt{2} - 116$ instead of $90\sqrt{2} - 116$). 
+- $(3\sqrt{2} - 2)^3$ :FOILing $(3\sqrt{2}-2)^2$ gives $22 - 12\sqrt{2}$ (not $22 - 6\sqrt{2}$), so multiplying by $(3\sqrt{2}-2)$ leaves you short by $12\sqrt{2}$ ($78\sqrt{2} - 116$ instead of $90\sqrt{2} - 116$). - Whoever thought it was funny to put cubics in an online no calculator test, fuck you.
+- 
+- 
