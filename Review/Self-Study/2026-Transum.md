@@ -24,3 +24,5 @@ https://www.transum.org/software/sw/starter_of_the_day/students/Surds.asp
 - For $\frac{6}{\sqrt{3}}$, $\sqrt{12}$ is mathematically equal to $2\sqrt{3}$, grading system requiring simplified radical form ($2\sqrt{3}$) rather than combining it back under a single radical
 - For $\frac{18\sqrt{4}}{3\sqrt{3}}$, you dropped the $\sqrt{3}$ from the denominator instead of rationalizing it (and left $\sqrt{4}$ unsimplified); dividing $18 \div 3 = 6$, simplifying $\sqrt{4} = 2$ to get $\frac{12}{\sqrt{3}}$, and multiplying top and bottom by $\sqrt{3}$ gives $\frac{12\sqrt{3}}{3} = 4\sqrt{3}$
 ## 2026-12-28 - Completed Surds Level 7 Self Test :
+- $\frac{15}{\sqrt{5}} - \sqrt{20}$ : You cannot subtract numbers directly inside square roots ($\sqrt{45} - \sqrt{20} \neq \sqrt{25}$); instead, simplify each term to like radicals first ($3\sqrt{5} - 2\sqrt{5}$) to get $\sqrt{5}$.
+- 
