@@ -131,3 +131,5 @@ https://en.wikipedia.org/wiki/Schr%C3%B6dinger%27s_cat
 SAM (Structured Atom Model) - Periodic Table - Allows you to view the shape of each element.  Why is He4 noble and stable despite being negative? Tetrahedron. It's Structure. There are no negative valence spots to bind. :
 https://structuredatom.org/atomizer/pte
 
+The Art of Electronics (3rd Edition) - Paul Horowitz :
+https://www.amazon.ca/Art-Electronics-Paul-Horowitz/dp/0521809266/?th=1
