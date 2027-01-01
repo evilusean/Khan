@@ -135,4 +135,6 @@ The Art of Electronics (3rd Edition) - Paul Horowitz :
 https://www.amazon.ca/Art-Electronics-Paul-Horowitz/dp/0521809266/?th=1
 Learning the Art of Electronics: A Hands-On Lab Course (2nd Edition) by Thomas C. Hayes and Paul Horowitz :
 https://www.amazon.ca/Learning-Art-Electronics-Hands-Course/dp/1009535188?th=1
+Learning The Art of Electronics : A Hands-On Lab Course - Parts Lists for each Lab :
 https://learningtheartofelectronics.com/
+https://learningtheartofelectronics.com/about-the-book/parts-lists/
